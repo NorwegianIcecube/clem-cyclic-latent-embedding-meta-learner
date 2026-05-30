@@ -1,0 +1,98 @@
+{
+    "anomaly_type": "Mode Collapse",
+    "stats": {
+        "expected_acc": 20.0,
+        "nl_acc": 21.022727272727273,
+        "wl_acc": 21.022727272727273,
+        "nl_ci": 3.475639341386335,
+        "wl_ci": 3.475639341386335,
+        "total_test_samples": 528.0,
+        "wl_prediction_distribution": {
+            "1": 322,
+            "0": 78,
+            "3": 69,
+            "4": 13,
+            "2": 46
+        },
+        "class_mappings": {
+            "train": [
+                {
+                    "original_class": 31,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 34,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 41,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 56,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 63,
+                    "mapped_label": 4
+                }
+            ],
+            "test": [
+                {
+                    "original_class": 0,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 3,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 54,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 87,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 92,
+                    "mapped_label": 4
+                }
+            ]
+        },
+        "secondary_test": {
+            "classes": [
+                72,
+                79,
+                61,
+                85,
+                11
+            ],
+            "mapping": [
+                {
+                    "original_class": 11,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 61,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 72,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 79,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 85,
+                    "mapped_label": 4
+                }
+            ],
+            "nl_acc": 21.022727272727273,
+            "wl_acc": 18.181818181818183,
+            "delta": -2.84090909090909
+        }
+    }
+}

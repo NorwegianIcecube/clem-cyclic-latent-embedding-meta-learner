@@ -1,0 +1,98 @@
+{
+    "anomaly_type": "Divergent Baseline",
+    "stats": {
+        "expected_acc": 20.0,
+        "nl_acc": 28.030303030303028,
+        "wl_acc": 26.89393939393939,
+        "nl_ci": 3.831138421108254,
+        "wl_ci": 3.782187126521805,
+        "total_test_samples": 528.0,
+        "wl_prediction_distribution": {
+            "1": 199,
+            "0": 115,
+            "4": 72,
+            "2": 103,
+            "3": 39
+        },
+        "class_mappings": {
+            "train": [
+                {
+                    "original_class": 29,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 32,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 40,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 53,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 59,
+                    "mapped_label": 4
+                }
+            ],
+            "test": [
+                {
+                    "original_class": 18,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 21,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 22,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 42,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 94,
+                    "mapped_label": 4
+                }
+            ]
+        },
+        "secondary_test": {
+            "classes": [
+                43,
+                67,
+                7,
+                46,
+                11
+            ],
+            "mapping": [
+                {
+                    "original_class": 7,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 11,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 43,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 46,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 67,
+                    "mapped_label": 4
+                }
+            ],
+            "nl_acc": 11.931818181818182,
+            "wl_acc": 20.643939393939394,
+            "delta": 8.712121212121213
+        }
+    }
+}

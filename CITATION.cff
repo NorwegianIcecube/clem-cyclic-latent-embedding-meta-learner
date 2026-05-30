@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or refer to the experiments in this repository, please cite the thesis."
+title: "CLEM: A Cyclic Latent Embedding Meta-learner for Few-shot Learning on Unseen Classes"
+authors:
+  - family-names: "Karlsen"
+    given-names: "Patrick"
+type: thesis
+year: 2026
+url: "https://github.com/<YOUR_GH_USERNAME>/clem-cyclic-latent-embedding-meta-learner"

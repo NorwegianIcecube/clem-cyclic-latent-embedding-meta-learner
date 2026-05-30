@@ -1,0 +1,168 @@
+{
+    "anomaly_type": "Positive Learning",
+    "stats": {
+        "expected_acc": 10.0,
+        "nl_acc": 6.646825396825397,
+        "wl_acc": 10.813492063492063,
+        "nl_ci": 1.5377916069500561,
+        "wl_ci": 1.9171600389334746,
+        "total_test_samples": 1008.0,
+        "wl_prediction_distribution": {
+            "6": 132,
+            "9": 181,
+            "1": 246,
+            "3": 83,
+            "0": 167,
+            "8": 93,
+            "7": 20,
+            "5": 28,
+            "4": 20,
+            "2": 38
+        },
+        "class_mappings": {
+            "train": [
+                {
+                    "original_class": 3,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 5,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 22,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 29,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 30,
+                    "mapped_label": 4
+                },
+                {
+                    "original_class": 39,
+                    "mapped_label": 5
+                },
+                {
+                    "original_class": 58,
+                    "mapped_label": 6
+                },
+                {
+                    "original_class": 67,
+                    "mapped_label": 7
+                },
+                {
+                    "original_class": 72,
+                    "mapped_label": 8
+                },
+                {
+                    "original_class": 97,
+                    "mapped_label": 9
+                }
+            ],
+            "test": [
+                {
+                    "original_class": 2,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 16,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 19,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 20,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 36,
+                    "mapped_label": 4
+                },
+                {
+                    "original_class": 41,
+                    "mapped_label": 5
+                },
+                {
+                    "original_class": 50,
+                    "mapped_label": 6
+                },
+                {
+                    "original_class": 55,
+                    "mapped_label": 7
+                },
+                {
+                    "original_class": 85,
+                    "mapped_label": 8
+                },
+                {
+                    "original_class": 90,
+                    "mapped_label": 9
+                }
+            ]
+        },
+        "secondary_test": {
+            "classes": [
+                32,
+                45,
+                68,
+                6,
+                9,
+                95,
+                47,
+                84,
+                83,
+                94
+            ],
+            "mapping": [
+                {
+                    "original_class": 6,
+                    "mapped_label": 0
+                },
+                {
+                    "original_class": 9,
+                    "mapped_label": 1
+                },
+                {
+                    "original_class": 32,
+                    "mapped_label": 2
+                },
+                {
+                    "original_class": 45,
+                    "mapped_label": 3
+                },
+                {
+                    "original_class": 47,
+                    "mapped_label": 4
+                },
+                {
+                    "original_class": 68,
+                    "mapped_label": 5
+                },
+                {
+                    "original_class": 83,
+                    "mapped_label": 6
+                },
+                {
+                    "original_class": 84,
+                    "mapped_label": 7
+                },
+                {
+                    "original_class": 94,
+                    "mapped_label": 8
+                },
+                {
+                    "original_class": 95,
+                    "mapped_label": 9
+                }
+            ],
+            "nl_acc": 11.904761904761905,
+            "wl_acc": 6.25,
+            "delta": -5.654761904761905
+        }
+    }
+}
